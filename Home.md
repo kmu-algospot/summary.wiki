@@ -10,4 +10,4 @@
 
 3. [알고리즘의 시간 복잡도 분석](https://github.com/kmu-algospot/summary/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98-%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-%EB%B6%84%EC%84%9D)
 
-4. [알고리즘의 정당성 분석]()
+4. [알고리즘의 정당성 분석](https://github.com/kmu-algospot/summary/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98-%EC%A0%95%EB%8B%B9%EC%84%B1-%EC%A6%9D%EB%AA%85)
