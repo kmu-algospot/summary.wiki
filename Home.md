@@ -2,6 +2,8 @@
 이 위키는 프로그래밍 대회에서 배우는 알고리즘 문제해결 전략이라는 책을 읽으며 정리 회고한 내용입니다.
 
 ## 목차
+
+### 1. 문제해결 시작하기
 1. [문제 해결 개관](https://github.com/kmu-algospot/summary/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B0%9C%EA%B4%80)
 
 2. [코딩과 디버깅에 관하여](https://github.com/kmu-algospot/summary/wiki/%EC%BD%94%EB%94%A9%EA%B3%BC-%EB%94%94%EB%B2%84%EA%B9%85%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC)
