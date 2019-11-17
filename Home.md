@@ -9,3 +9,5 @@
 2. [코딩과 디버깅에 관하여](https://github.com/kmu-algospot/summary/wiki/%EC%BD%94%EB%94%A9%EA%B3%BC-%EB%94%94%EB%B2%84%EA%B9%85%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC)
 
 3. [알고리즘의 시간 복잡도 분석](https://github.com/kmu-algospot/summary/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98-%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-%EB%B6%84%EC%84%9D)
+
+4. [알고리즘의 정당성 분석]()
